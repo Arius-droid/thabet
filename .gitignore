@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+# مولَّد — لا يُدفع للنسخة: يُعاد بناؤه في CI
+site/index.html
+site/data.json
+site/data.js
+site/d/

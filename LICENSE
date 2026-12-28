@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Arius-droid (thabet)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Additional Notice / إشعار إضافي غير منفصل عن الترخيص
+
+This repository documents its own limits. Every asset ships with a `SCOPE.md`
+describing what it does NOT do, and an `EVIDENCE.md` listing what was actually
+tested. Blank fields mean NOT TESTED — they are not an oversight and must not be
+read as an implicit warranty.
+
+No claim in this repository should be interpreted as a security audit.
+AI-assisted review notes are observations, not guarantees.
+
+تُرفق كل أصول هذا المستودع بملف حدود يوضّح ما **لا** يفعله، وسجل أدلة يوضّح ما
+اختُبر فعلاً. الخانات الفارغة تعني «غير مُختبَر»، ولا تُقرأ كضمان ضمني.
+لا يُعدّ أي نص هنا تدقيقاً أمنياً.
