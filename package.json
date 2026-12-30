@@ -1,0 +1,20 @@
+{
+  "name": "thabet",
+  "version": "0.1.0",
+  "description": "ثابت — مكتبة أصول موثّقة بحدودها: مكوّنات RTL وأوامر ذكاء اصطناعي، كل إصدار مثبّت ببصمته وكل ادعاء بدليله.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/validate.mjs && node scripts/verify.mjs",
+    "strict": "node scripts/validate.mjs --strict && node scripts/verify.mjs",
+    "test": "node scripts/selftest.mjs",
+    "seal": "node scripts/library.mjs seal",
+    "add": "node scripts/library.mjs add",
+    "build": "node scripts/library.mjs index && node scripts/site.mjs",
+    "serve": "node scripts/site.mjs && python3 -m http.server 8080 --directory site",
+    "browsers": "node scripts/browser.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/Arius-droid/thabet.git" }
+}

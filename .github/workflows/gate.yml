@@ -1,0 +1,40 @@
+name: gate
+on:
+  pull_request:
+    paths: ['assets/**', 'scripts/**', 'standards/**', 'llms.txt']
+  push: { branches: [main] }
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+
+      - name: هل الحارس نفسه يعمل؟ (من يختبر البوابة)
+        run: node scripts/selftest.mjs
+
+      - name: الحارس البنيوي (بوابة إلزامية)
+        run: node scripts/validate.mjs --strict
+
+      - name: الفحص المادي القابل للقياس
+        run: node scripts/verify.mjs
+
+      - name: منع الوعود بلا بصمة
+        run: |
+          node scripts/library.mjs seal
+          git diff --exit-code assets || {
+            echo "::error::ملفات معدّلة بلا إعادة تثبيت للبصمة — التعديل بعد الاعتماد ممنوع."
+            exit 1
+          }
+
+      # الاختبار الذي لا يمكن تزويره: متصفح حقيقي — إن لم يعمل لا يُعتمد الأصل.
+      - name: تثبيت المتصفحات
+        if: github.event_name == 'pull_request'
+        run: npx --yes playwright@latest install --with-deps chromium webkit firefox
+
+      - name: تشغيل demos + أخطاء الطرفية
+        if: github.event_name == 'pull_request'
+        run: node scripts/browser.mjs
