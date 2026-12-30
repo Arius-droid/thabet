@@ -1,0 +1,64 @@
+/* tb-tabs — تبويبات متجاوبة بمفاتيح ولوحة (L1: تحتاج ملف JS واحداً) */
+.tb-tabs {
+  --tb-tab-line: #dfe3ea;
+  --tb-tab-ink: #4a5262;
+  --tb-tab-active: #1b4dd8;
+  --tb-tab-panel: #ffffff;
+  display: block;
+  font-size: 1rem;
+}
+.tb-tabs__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block-end: 2px solid var(--tb-tab-line);
+}
+.tb-tabs__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 0.95rem;
+  margin-block-end: -2px;
+  border: 1px solid transparent;
+  border-radius: 0.6rem 0.6rem 0 0;
+  background: none;
+  color: var(--tb-tab-ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+.tb-tabs__tab:hover { background: #f2f5fb; }
+.tb-tabs__tab:focus-visible {
+  outline: 2px solid var(--tb-tab-active);
+  outline-offset: 2px;
+}
+.tb-tabs__tab[aria-selected="true"] {
+  color: var(--tb-tab-active);
+  border-color: var(--tb-tab-line) var(--tb-tab-line) var(--tb-tab-panel);
+  background: var(--tb-tab-panel);
+  box-shadow: inset 0 2px 0 var(--tb-tab-active);
+}
+.tb-tabs__panel {
+  padding: 1rem 0.25rem;
+  color: #1a1f2b;
+}
+.tb-tabs__panel[hidden] { display: none; }
+.tb-tabs__count {
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: #eef1f7;
+  color: #454e5f;
+  font-size: 0.75em;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 30em) {
+  .tb-tabs__list { gap: 0; }
+  .tb-tabs__tab { flex: 1 1 auto; justify-content: center; padding: 0.6rem 0.4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tb-tabs__tab { transition: none; }
+}
