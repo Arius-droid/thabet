@@ -1,0 +1,85 @@
+/* tb-ripple-btn — شارة أثر ضغط، CSS خالص (L0) | ما يُنشر للمستخدم هو هذا الملف فقط */
+.tb-ripple-btn {
+  --tb-rb-bg: #1f6feb;
+  --tb-rb-fg: #ffffff;
+  --tb-rb-ripple: rgb(255 255 255 / 0.42);
+  --tb-rb-radius: 0.75em;
+  --tb-rb-pad-block: 0.8em;
+  --tb-rb-pad-inline: 1.6em;
+  --tb-rb-ring: #1f6feb;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  gap: 0.5em;
+  align-items: center;
+  justify-content: center;
+  padding-block: var(--tb-rb-pad-block);
+  padding-inline: var(--tb-rb-pad-inline);
+  border: 0;
+  border-radius: var(--tb-rb-radius);
+  background: var(--tb-rb-bg);
+  color: var(--tb-rb-fg);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.tb-ripple-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0;
+  background: radial-gradient(circle at var(--tb-rb-x, 50%) var(--tb-rb-y, 50%), var(--tb-rb-ripple) 0, transparent 58%) no-repeat;
+  background-position: center;
+  transform: scale(0.2);
+}
+.tb-ripple-btn:active::after {
+  animation: tb-rb-ripple 0.55s ease-out;
+}
+.tb-ripple-btn:focus-visible {
+  outline: 2px solid var(--tb-rb-ring);
+  outline-offset: 3px;
+}
+/* المعطَّل: لوحة رمادية صريحة بدل opacity.
+   v1.0.0 كان يستعمل opacity:.55 فيبقى الزر «أزرق باهتاً» ويقرأ كأنه نشط.
+   ملاحظة بشرية من أول اختبار بصري (2026-12-30) — لم تلتقطها أي أداة. */
+.tb-ripple-btn:disabled,
+.tb-ripple-btn[aria-disabled="true"] {
+  --tb-rb-bg: #e6e9ef;
+  --tb-rb-fg: #5b6472;
+  --tb-rb-ripple: transparent;
+  cursor: not-allowed;
+}
+.tb-ripple-btn:disabled::after,
+.tb-ripple-btn[aria-disabled="true"]::after {
+  display: none;
+}
+.tb-ripple-btn--ghost {
+  --tb-rb-bg: transparent;
+  --tb-rb-fg: #1f6feb;
+  --tb-rb-ripple: rgb(31 111 235 / 0.24);
+  box-shadow: inset 0 0 0 1px currentcolor;
+}
+.tb-ripple-btn--sm {
+  --tb-rb-pad-block: 0.5em;
+  --tb-rb-pad-inline: 1.05em;
+  font-size: 0.875em;
+}
+@keyframes tb-rb-ripple {
+  from { opacity: 1; transform: scale(0.2); }
+  to { opacity: 0; transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tb-ripple-btn::after { display: none; }
+  .tb-ripple-btn:active { transform: none; }
+}
+@media (max-width: 30em) {
+  .tb-ripple-btn {
+    --tb-rb-pad-inline: 1.25em;
+    inline-size: 100%;
+  }
+}

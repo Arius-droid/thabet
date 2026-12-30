@@ -1,0 +1,73 @@
+{
+  "id": "CMP-0001",
+  "slug": "tb-ripple-btn",
+  "name_ar": "زر بأثر تموّج (بلا جافاسكربت)",
+  "name_en": "CSS-only Ripple Button",
+  "asset_type": "component",
+  "domain": "cosmetic",
+  "autonomy_level": "L0",
+  "status": "review",
+  "visibility": "public",
+  "risk": "low",
+  "author": "ai:qwen",
+  "reviewer": null,
+  "reviewed_by_human": false,
+  "description_ar": "زر استجابة بصرية عند الضغط، بملف CSS واحد، مع دعم كامل لاتجاهي الكتابة وحلقة تركيز ظاهرة.",
+  "approved_version": "",
+  "next_review": "",
+  "reproducible": [
+    "node scripts/verify.mjs",
+    "node scripts/validate.mjs"
+  ],
+  "dependencies": [],
+  "variables": [],
+  "model": null,
+  "claims": {
+    "zero_dependency": true,
+    "rtl_safe": true,
+    "responsive": true,
+    "browser_matrix": false,
+    "security_audit": false
+  },
+  "scope": "SCOPE.md",
+  "evidence": "EVIDENCE.md",
+  "files": [
+    {
+      "path": "demo.html",
+      "sha256": "8f9f5a11e8427045a1ba3f5a5b3cdd2a148b7524a55965b59f8d9a60dcf40996"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "sha256": "feebd7a2c4590144812bb8b1b735b1b9f3e174739fc0068a78dd9fc973ae0c59"
+    },
+    {
+      "path": "README.md",
+      "sha256": "6c3e0829a7d06657a37c92164b13362ff0a0b7c6918c8072df33b753bbc31544"
+    },
+    {
+      "path": "SCOPE.md",
+      "sha256": "67d5660c39f6d224ac1f3761a46c89facce2cd5e3be346686d9f928f6aca119e"
+    },
+    {
+      "path": "style.css",
+      "sha256": "8666db417bb0032dbb363968c9facc419017a5edc8bf4bda20ca5224b2c43491"
+    }
+  ],
+  "sealed_at": "2026-12-30",
+  "description_en": "CSS-only press ripple for buttons. Zero JavaScript, zero dependencies, correct in both RTL and LTR, with a visible focus ring and reduced-motion support.",
+  "current_version": "1.1.0",
+  "change_log": [
+    {
+      "v": "1.1.0",
+      "date": "2026-12-30",
+      "change": "لوحة رمادية للزر المعطّل بدل opacity:.55",
+      "why": "ملاحظة بشرية من أول اختبار بصري: الأزرق الباهت يُقرأ كأنه نشط"
+    },
+    {
+      "v": "1.0.0",
+      "date": "2026-12-29",
+      "change": "الإصدار الأول",
+      "why": "—"
+    }
+  ]
+}
