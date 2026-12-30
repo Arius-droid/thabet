@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tb-stat — عرض</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{margin:0;padding:24px;background:#f6f7fb;color:#10151d;font:16px/1.7 system-ui,Tahoma,sans-serif}
+h1{font-size:19px;margin:0 0 6px}
+section{background:#fff;border:1px solid #e2e5ec;border-radius:14px;padding:18px;margin:14px 0}
+h2{font-size:14px;color:#5a6272;margin:0 0 14px;font-weight:600}
+.stats{display:flex;flex-wrap:wrap;gap:16px}
+</style>
+</head>
+<body>
+<h1>لوحة أرقام — لا انقلاب ولا تفكّك</h1>
+<p>المشكلة التي يحلّها هذا الملف: رقم لاتيني أو نسبة مئوية داخل جملة عربية تنقلب مكانها. هنا كل رقم معزول ثنائياً.</p>
+
+<section dir="rtl">
+<h2>عربية (RTL) — أرقام لاتينية + هندية عند الطلب</h2>
+<div class="stats">
+  <div class="tb-stat">
+    <span class="tb-stat__num">1,284,309</span>
+    <span class="tb-stat__label">زيارة هذا الشهر</span>
+    <span class="tb-stat__bar"><span style="--tb-st-fill: 68%"></span></span>
+  </div>
+  <div class="tb-stat">
+    <span class="tb-stat__num">3.4<span class="tb-stat__unit">%</span></span>
+    <span class="tb-stat__label">معدل التحويل <span class="tb-stat__delta">▲ 0.6 نقطة</span></span>
+  </div>
+  <div class="tb-stat">
+    <span class="tb-stat__num" lang="ar">٢٤ دقيقة</span>
+    <span class="tb-stat__label">متوسط الجلسة <span class="tb-stat__delta tb-stat__delta--down">▼ ١٪</span></span>
+  </div>
+  <div class="tb-stat">
+    <span class="tb-stat__num">+12,847 ‏(RE 35)</span>
+    <span class="tb-stat__label">المتابعون — مقارنة بـ 35 مستهدفة</span>
+    <span class="tb-stat__bar"><span style="--tb-st-fill: 92%"></span></span>
+  </div>
+</div>
+</section>
+
+<section dir="ltr">
+<h2>إنجليزية (LTR) — نفس الملف، الأعمدة تنعكس وحدها</h2>
+<div class="stats">
+  <div class="tb-stat">
+    <span class="tb-stat__num">1,284,309</span>
+    <span class="tb-stat__label">visits this month</span>
+    <span class="tb-stat__bar"><span style="--tb-st-fill: 68%"></span></span>
+  </div>
+  <div class="tb-stat">
+    <span class="tb-stat__num">3.4<span class="tb-stat__unit">%</span></span>
+    <span class="tb-stat__label">conversion rate <span class="tb-stat__delta">▲ 0.6pt</span></span>
+  </div>
+</div>
+</section>
+</body>
+</html>
