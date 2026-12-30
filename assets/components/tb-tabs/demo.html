@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tb-tabs — عرض</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{margin:0;padding:24px;background:#f6f7fb;color:#111;font:16px/1.6 system-ui,Tahoma,sans-serif}
+h1{font-size:19px;margin:0 0 6px}
+section{background:#fff;border:1px solid #e2e5ec;border-radius:14px;padding:18px;margin:14px 0}
+h2{font-size:14px;color:#5a6272;margin:0 0 14px;font-weight:600}
+code{background:#eef1f7;padding:.1em .35em;border-radius:.3em}
+</style>
+</head>
+<body>
+<h1>تبويبات بلوحة مفاتيح ودعم اتجاهين</h1>
+<p>ملفان فقط: <code>style.css</code> و <code>tb-tabs.js</code>. جرّب <kbd>Tab</kbd> ثم الأسهم <kbd>←</kbd> <kbd>→</kbd> و <kbd>Home</kbd> <kbd>End</kbd>.</p>
+
+<section dir="rtl">
+<h2>RTL — الأسهم تنعكس تلقائياً حسب اتجاه الحاوية</h2>
+<div class="tb-tabs">
+  <div class="tb-tabs__list" role="tablist" aria-label="حالة الطلبات">
+    <button class="tb-tabs__tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">قيد المراجعة <span class="tb-tabs__count">٧</span></button>
+    <button class="tb-tabs__tab" role="tab" id="t2" aria-controls="p2" aria-selected="false">معتمدة <span class="tb-tabs__count">٢٤</span></button>
+    <button class="tb-tabs__tab" role="tab" id="t3" aria-controls="p3" aria-selected="false">مرفوضة</button>
+  </div>
+  <div class="tb-tabs__panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
+    <p>سبع عناصر تنتظر قراراً بشرياً. لا يعتمدها النظام من تلقاء نفسه مهما نجحت في الاختبار.</p>
+  </div>
+  <div class="tb-tabs__panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0" hidden>
+    <p>أربعة وعشرون عنصراً معتمداً، لكل واحد رقم إصدار مثبّت.</p>
+  </div>
+  <div class="tb-tabs__panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0" hidden>
+    <p>الرفض مسجّل بسببه، والسجل يبقى بعد الأرشفة.</p>
+  </div>
+</div>
+</section>
+
+<section dir="ltr">
+<h2>LTR — نفس الملفات، بلا سطر تعديل واحد</h2>
+<div class="tb-tabs">
+  <div class="tb-tabs__list" role="tablist" aria-label="Request status">
+    <button class="tb-tabs__tab" role="tab" id="e1" aria-controls="q1" aria-selected="true">In review <span class="tb-tabs__count">7</span></button>
+    <button class="tb-tabs__tab" role="tab" id="e2" aria-controls="q2" aria-selected="false">Approved <span class="tb-tabs__count">24</span></button>
+  </div>
+  <div class="tb-tabs__panel" role="tabpanel" id="q1" aria-labelledby="e1" tabindex="0">
+    <p>Seven items await a human decision. Nothing self-approves.</p>
+  </div>
+  <div class="tb-tabs__panel" role="tabpanel" id="q2" aria-labelledby="e2" tabindex="0" hidden>
+    <p>Twenty-four approved items, each pinned to a sealed version.</p>
+  </div>
+</div>
+</section>
+<script type="module" src="tb-tabs.js"></script>
+</body>
+</html>
