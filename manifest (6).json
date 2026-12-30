@@ -1,0 +1,61 @@
+{
+  "id": "CMP-0002",
+  "slug": "xv-tabs",
+  "name_ar": "تبويبات بلوحة مفاتيح ودعم الاتجاهين",
+  "name_en": "Accessible Tabs (RTL/LTR)",
+  "asset_type": "component",
+  "domain": "rtl",
+  "autonomy_level": "L1",
+  "status": "draft",
+  "risk": "medium",
+  "author": "ai:qwen",
+  "reviewer": null,
+  "reviewed_by_human": false,
+  "description_ar": "مجموعة تبويبات بـ ARIA صحيحة وتنقّل بالأسهم ينعكس آلياً مع اتجاه الحاوية.",
+  "approved_version": "",
+  "next_review": "",
+  "reproducible": [
+    "node scripts/verify.mjs",
+    "node scripts/validate.mjs"
+  ],
+  "dependencies": [],
+  "variables": [],
+  "model": null,
+  "claims": {
+    "zero_dependency": true,
+    "rtl_safe": true,
+    "responsive": true,
+    "browser_matrix": false,
+    "security_audit": false
+  },
+  "scope": "SCOPE.md",
+  "evidence": "EVIDENCE.md",
+  "files": [
+    {
+      "path": "demo.html",
+      "sha256": "b0faff0922993e307ce8665b3891543f32c80a77eba329bae995887bead010a8"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "sha256": "6c27d22aafbc9ee76e4cdedae7dc6de41a2ab1f7e334f3a1361b115ef5fb06cb"
+    },
+    {
+      "path": "README.md",
+      "sha256": "7967372c56b9526206e1a28c6f97f33d087d15703d9f9b6e86342dd3abf00af7"
+    },
+    {
+      "path": "SCOPE.md",
+      "sha256": "fcc474648293054bdc8d51b72ea0584f67ea9fe9181674c210bdb08fb69d9a97"
+    },
+    {
+      "path": "style.css",
+      "sha256": "5a1100284104aa09e0f2064caf615e655b57420fde54df8a1ee82a44fdc6fe03"
+    },
+    {
+      "path": "xv-tabs.js",
+      "sha256": "d5781be72c1c3b433c5b8c53a7e054714bb72a76b79a2afb8d641864e16b13e5"
+    }
+  ],
+  "sealed_at": "2026-12-28",
+  "description_en": "Accessible tabs with roving tabindex and arrow/Home/End navigation that mirrors automatically with the container's writing direction. One CSS file plus one JS module."
+}

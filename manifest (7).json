@@ -1,0 +1,81 @@
+{
+  "id": "PRM-0001",
+  "slug": "xv-scope-aware-review",
+  "name_ar": "أمر مراجعة واجهة يقرأ حدود الأصل أولاً",
+  "name_en": "Scope-Aware UI Review Prompt",
+  "asset_type": "prompt",
+  "domain": "rtl",
+  "autonomy_level": "NA",
+  "status": "testing",
+  "risk": "low",
+  "author": "ai:qwen",
+  "reviewer": null,
+  "reviewed_by_human": false,
+  "description_ar": "يقلّل الإيجابيات الكاذبة في مراجعات الذكاء الاصطناعي بجبر النموذج على قراءة ملف الحدود قبل الحكم، ثم تصنيف كل ملاحظة.",
+  "approved_version": "",
+  "next_review": "",
+  "reproducible": [
+    "node scripts/validate.mjs",
+    "3 تشغيلات موثّقة قبل الاعتماد"
+  ],
+  "dependencies": [],
+  "body": "prompt.md",
+  "variables": [
+    {
+      "name": "declared_scope",
+      "desc": "نطاق الأصل كما أعلنه مؤلّفه في SCOPE.md"
+    },
+    {
+      "name": "target_use",
+      "desc": "الغرض الذي سيُستعمل فيه (نموذج أولي/إنتاج/تعليمي)"
+    },
+    {
+      "name": "autonomy_level",
+      "desc": "L0 أو L1 أو L2 — يحدّد ما يُعقل مطالبته به"
+    },
+    {
+      "name": "audience",
+      "desc": "من سيستعمله: مطوّر أو غير مبرمج"
+    },
+    {
+      "name": "code",
+      "desc": "الكود المراد مراجعته كما هو"
+    },
+    {
+      "name": "scope_file",
+      "desc": "نص SCOPE.md المرفق مع الأصل"
+    }
+  ],
+  "model": {
+    "requirement": "نموذج بسياق يكفي للكود + ملف الحدود + الأمر معاً؛ لم يُجمَّد على إصدار محدد (مقيّد معلوم)"
+  },
+  "claims": {
+    "zero_dependency": false,
+    "rtl_safe": false,
+    "responsive": false,
+    "browser_matrix": false,
+    "security_audit": false
+  },
+  "scope": "SCOPE.md",
+  "evidence": "EVIDENCE.md",
+  "files": [
+    {
+      "path": "EVIDENCE.md",
+      "sha256": "f9200c54d830469eb19204eef0227789276eb6176c147b4fcf4e97b7a2870c37"
+    },
+    {
+      "path": "prompt.md",
+      "sha256": "32a029699bdff76af20250680a54bf186ea89a2a7c88bee133d5c8cef5533caa"
+    },
+    {
+      "path": "README.md",
+      "sha256": "cb25a06d402cc6a5872b4ddacb40063aa816321b45a7ad48ea433d1e9241f15d"
+    },
+    {
+      "path": "SCOPE.md",
+      "sha256": "8660d443bde82c5ec0b249d178dfe41291ebbf054f828604a3160212e18d8947"
+    }
+  ],
+  "sealed_at": "2026-12-28",
+  "description_en": "Review prompt that forces a model to read an asset's SCOPE file first, then classify every finding as real bug / documented limit / out of scope / false positive — cutting the invented-vulnerability noise."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "CMP-0001",
+  "slug": "tb-ripple-btn",
+  "name_ar": "زر بأثر تموّج (بلا جافاسكربت)",
+  "name_en": "CSS-only Ripple Button",
+  "asset_type": "component",
+  "domain": "cosmetic",
+  "autonomy_level": "L0",
+  "status": "review",
+  "visibility": "public",
+  "risk": "low",
+  "author": "ai:qwen",
+  "reviewer": null,
+  "reviewed_by_human": false,
+  "description_ar": "زر استجابة بصرية عند الضغط، بملف CSS واحد، مع دعم كامل لاتجاهي الكتابة وحلقة تركيز ظاهرة.",
+  "approved_version": "",
+  "next_review": "",
+  "reproducible": [
+    "node scripts/verify.mjs",
+    "node scripts/validate.mjs"
+  ],
+  "dependencies": [],
+  "variables": [],
+  "model": null,
+  "claims": {
+    "zero_dependency": true,
+    "rtl_safe": true,
+    "responsive": true,
+    "browser_matrix": false,
+    "security_audit": false
+  },
+  "scope": "SCOPE.md",
+  "evidence": "EVIDENCE.md",
+  "files": [
+    {
+      "path": "demo.html",
+      "sha256": "8f9f5a11e8427045a1ba3f5a5b3cdd2a148b7524a55965b59f8d9a60dcf40996"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "sha256": "006445355c2a8b1361356cf80b51c2bfa061859e11b770b9421a0f3ddeddfb68"
+    },
+    {
+      "path": "README.md",
+      "sha256": "6c3e0829a7d06657a37c92164b13362ff0a0b7c6918c8072df33b753bbc31544"
+    },
+    {
+      "path": "SCOPE.md",
+      "sha256": "116473356eba8410f884f17feffc34e715523ccfd58f03d1613641c44e53ddca"
+    },
+    {
+      "path": "style.css",
+      "sha256": "2bdda8bd488c317677e92ebd29e691ae2151767fab29513440134f119811bbe5"
+    }
+  ],
+  "sealed_at": "2026-12-28",
+  "description_en": "CSS-only press ripple for buttons. Zero JavaScript, zero dependencies, correct in both RTL and LTR, with a visible focus ring and reduced-motion support."
+}

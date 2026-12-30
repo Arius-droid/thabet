@@ -1,0 +1,57 @@
+{
+  "id": "CMP-0004",
+  "slug": "xv-stat",
+  "name_ar": "بطاقة رقم لا ينقلب داخل النص العربي",
+  "name_en": "Bidi-safe Stat Block",
+  "asset_type": "component",
+  "domain": "rtl",
+  "autonomy_level": "L0",
+  "status": "testing",
+  "risk": "low",
+  "description_ar": "عرض إحصاء بأرقام معزولة ثنائياً وجدولية، وشريط تقدّم يتّجه تلقائياً حسب اتجاه الصفحة.",
+  "claims": {
+    "zero_dependency": true,
+    "rtl_safe": true,
+    "responsive": true,
+    "browser_matrix": false,
+    "security_audit": false
+  },
+  "author": "ai:qwen",
+  "reviewer": null,
+  "reviewed_by_human": false,
+  "approved_version": "",
+  "next_review": "",
+  "reproducible": [
+    "node scripts/verify.mjs",
+    "node scripts/validate.mjs"
+  ],
+  "dependencies": [],
+  "variables": [],
+  "model": null,
+  "scope": "SCOPE.md",
+  "evidence": "EVIDENCE.md",
+  "files": [
+    {
+      "path": "demo.html",
+      "sha256": "f694d5729f3528dbd6b8b40006633c9e2d0e1beb485152e2a20e3fa6e15106a5"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "sha256": "8811b3750a63fe904fd09f6b703570140bb0f67bc49e87c272a325656dec61eb"
+    },
+    {
+      "path": "README.md",
+      "sha256": "2aa8eee08d5f905dd7a26d768271f6a489c080c72e0eff45e290b55311c7ae04"
+    },
+    {
+      "path": "SCOPE.md",
+      "sha256": "3d2ecc528fb4a1f40e3b3d0904a35bdb29a620ad92bedb384d49a61971475d51"
+    },
+    {
+      "path": "style.css",
+      "sha256": "55db28e43f647039825e82595c0ae6991c20c1ecb2dc7290edef90e4ba72055c"
+    }
+  ],
+  "sealed_at": "2026-12-28",
+  "description_en": "Stat block that keeps numbers from reordering inside Arabic sentences (bidi isolation, tabular figures) and fills its progress bar from the correct side in either direction."
+}

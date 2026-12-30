@@ -1,0 +1,58 @@
+{
+  "id": "CMP-0003",
+  "slug": "tb-field",
+  "name_ar": "حقل إدخال بوعي اتجاهي (بلا جافاسكربت)",
+  "name_en": "Direction-aware Input Field",
+  "asset_type": "component",
+  "domain": "rtl",
+  "autonomy_level": "L0",
+  "status": "testing",
+  "visibility": "public",
+  "risk": "low",
+  "description_ar": "حقل نص مع أيقونة وتلميح وحالة خطأ، يستخدم الخصائص المنطقية فلا تنقلب الأيقونة فوق النص في العربية.",
+  "claims": {
+    "zero_dependency": true,
+    "rtl_safe": true,
+    "responsive": true,
+    "browser_matrix": false,
+    "security_audit": false
+  },
+  "author": "ai:qwen",
+  "reviewer": null,
+  "reviewed_by_human": false,
+  "approved_version": "",
+  "next_review": "",
+  "reproducible": [
+    "node scripts/verify.mjs",
+    "node scripts/validate.mjs"
+  ],
+  "dependencies": [],
+  "variables": [],
+  "model": null,
+  "scope": "SCOPE.md",
+  "evidence": "EVIDENCE.md",
+  "files": [
+    {
+      "path": "demo.html",
+      "sha256": "44f51c9826a7370ccf81f2772841190fcb26c032f0862a01de30e61b44b79bce"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "sha256": "ea7a6630b17e8e4c24a90958c25045d930f7ab2ea84eeceb07fac0f004e4fa0e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1d7eb2d8b0e2ab89dd61d674557d2fdd143c1d142bba050b8ebc267bd941a72c"
+    },
+    {
+      "path": "SCOPE.md",
+      "sha256": "601b2b82e781e21f4c671b03bf5dd4b13c3b1ee039687d7d23ead06d6b0f1f8f"
+    },
+    {
+      "path": "style.css",
+      "sha256": "427633900db37a030e0c804deb0f57d19763eab848314475ad8dda31b1d0f9df"
+    }
+  ],
+  "sealed_at": "2026-12-28",
+  "description_en": "Input field with icon, hint and error state laid out with logical properties, so the icon never overlaps Arabic text. Pure CSS; validation is deliberately out of scope."
+}
