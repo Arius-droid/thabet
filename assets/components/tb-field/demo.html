@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tb-field — عرض</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{margin:0;padding:24px;background:#f6f7fb;color:#10151d;font:16px/1.7 system-ui,Tahoma,sans-serif}
+h1{font-size:19px;margin:0 0 6px}
+section{background:#fff;border:1px solid #e2e5ec;border-radius:14px;padding:18px;margin:14px 0;max-width:30rem}
+h2{font-size:14px;color:#5a6272;margin:0 0 14px;font-weight:600}
+.grid{display:grid;gap:16px}
+</style>
+</head>
+<body>
+<h1>حقل إدخال — الأيقونة لا تنقلب فوق النص</h1>
+<p>ملف <code>style.css</code> وحده. لا جافاسكربت، ولا مكتبة أيقونات (SVG مضمّن للعرض فقط).</p>
+
+<section dir="rtl">
+<h2>RTL — مسافة الأيقونة محسوبة من اليمين</h2>
+<div class="grid">
+  <label class="tb-field">
+    <span class="tb-field__label">البريد الإلكتروني للعمل</span>
+    <span class="tb-field__box">
+      <svg class="tb-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 7l9 6 9-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+      <input class="tb-field__input" type="email" name="email" placeholder="name@company.sa" autocomplete="email">
+    </span>
+    <span class="tb-field__hint">لن نرسل رسائل تسويقية إلى هذا العنوان.</span>
+  </label>
+
+  <label class="tb-field tb-field--invalid">
+    <span class="tb-field__label">رقم الجوال</span>
+    <span class="tb-field__box">
+      <input class="tb-field__input" type="tel" name="phone" value="05123" aria-describedby="ph-hint">
+    </span>
+    <span class="tb-field__hint" id="ph-hint">10 أرقام تبدأ بـ 05.</span>
+  </label>
+
+  <label class="tb-field">
+    <span class="tb-field__label">نبذة عنك</span>
+    <span class="tb-field__box">
+      <input class="tb-field__input" type="text" name="bio" placeholder="140 حرفاً كحد أقصى">
+      <span class="tb-field__count">0/140</span>
+    </span>
+    <span class="tb-field__hint">يظهر هذا النص في ملفك العام.</span>
+  </label>
+
+  <label class="tb-field">
+    <span class="tb-field__label">حقل معطَّل</span>
+    <span class="tb-field__box">
+      <input class="tb-field__input" type="text" name="locked" value="لا يمكن التعديل" disabled>
+    </span>
+  </label>
+</div>
+</section>
+
+<section dir="ltr">
+<h2>LTR — نفس الملف، الأيقونة تنتقل لليسار وحدها</h2>
+<label class="tb-field">
+  <span class="tb-field__label">Work email</span>
+  <span class="tb-field__box">
+    <svg class="tb-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 7l9 6 9-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+    <input class="tb-field__input" type="email" name="email_en" placeholder="name@company.com" autocomplete="email">
+  </span>
+  <span class="tb-field__hint">We will not send marketing mail here.</span>
+</label>
+</section>
+</body>
+</html>

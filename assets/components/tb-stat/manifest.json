@@ -16,12 +16,43 @@
   "description_en": "Stat block that keeps numbers from reordering inside Arabic sentences (bidi isolation, tabular figures) and fills its progress bar from the correct side in either direction.",
   "approved_version": "",
   "next_review": "",
-  "reproducible": ["node scripts/verify.mjs", "node scripts/validate.mjs"],
+  "reproducible": [
+    "node scripts/verify.mjs",
+    "node scripts/validate.mjs"
+  ],
   "dependencies": [],
   "variables": [],
   "model": null,
-  "claims": { "zero_dependency": true, "rtl_safe": true, "responsive": true, "browser_matrix": false, "security_audit": false },
+  "claims": {
+    "zero_dependency": true,
+    "rtl_safe": true,
+    "responsive": true,
+    "browser_matrix": false,
+    "security_audit": false
+  },
   "scope": "SCOPE.md",
   "evidence": "EVIDENCE.md",
-  "files": []
+  "files": [
+    {
+      "path": "demo.html",
+      "sha256": "5ade8898096af05e23864759a1d28e44584455e6ebf436f424a14468a9d71cef"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "sha256": "5589196a6cbbf66bca18b556687f79a37c2f441e6b6e1c76a026f8a1f78349fd"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b36e7eaf267ff55cba50572f458104a6a19f7e7e7f17922472c5f4838b7ac825"
+    },
+    {
+      "path": "SCOPE.md",
+      "sha256": "152d9ed6379fa9f0c7c0f976a459d3d9bcd19c24e7a55a47b205c5a8b6fcda84"
+    },
+    {
+      "path": "style.css",
+      "sha256": "ddd33e9aeff42b2c3e17e554428188bf833ade1a51fdb598c4765f84170028c5"
+    }
+  ],
+  "sealed_at": "2026-12-30"
 }

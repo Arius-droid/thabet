@@ -16,12 +16,43 @@
   "description_en": "Input field with icon, hint and error state laid out with logical properties, so the icon never overlaps Arabic text. Pure CSS; validation is deliberately out of scope.",
   "approved_version": "",
   "next_review": "",
-  "reproducible": ["node scripts/verify.mjs", "node scripts/validate.mjs"],
+  "reproducible": [
+    "node scripts/verify.mjs",
+    "node scripts/validate.mjs"
+  ],
   "dependencies": [],
   "variables": [],
   "model": null,
-  "claims": { "zero_dependency": true, "rtl_safe": true, "responsive": true, "browser_matrix": false, "security_audit": false },
+  "claims": {
+    "zero_dependency": true,
+    "rtl_safe": true,
+    "responsive": true,
+    "browser_matrix": false,
+    "security_audit": false
+  },
   "scope": "SCOPE.md",
   "evidence": "EVIDENCE.md",
-  "files": []
+  "files": [
+    {
+      "path": "demo.html",
+      "sha256": "44f51c9826a7370ccf81f2772841190fcb26c032f0862a01de30e61b44b79bce"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "sha256": "1cb64ac712a3121ba89ea9de28117233f53b3789448478668a92598f8108b82e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b71faa6440381fa72fc53d494ad54781b5a869111768dc2e0a8d634a874389c6"
+    },
+    {
+      "path": "SCOPE.md",
+      "sha256": "1ddbe0f4241625293f45766657b9998ccd7c8b3a4280a110e621cdf603dcd35d"
+    },
+    {
+      "path": "style.css",
+      "sha256": "427633900db37a030e0c804deb0f57d19763eab848314475ad8dda31b1d0f9df"
+    }
+  ],
+  "sealed_at": "2026-12-30"
 }
