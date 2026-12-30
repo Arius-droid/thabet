@@ -1,0 +1,74 @@
+/* tb-field — حقل إدخال بوعي اتجاهي (L0: CSS خالص، صفر جافاسكربت)
+   المشكلة الحقيقية: الأيقونة بـ left: تنقلب فوق النص في العربية. هنا خصائص منطقية. */
+.tb-field {
+  --tb-fd-line: #cfd6e0;
+  --tb-fd-focus: #1b4dd8;
+  --tb-fd-bg: #ffffff;
+  --tb-fd-ink: #10151d;
+  --tb-fd-mut: #64708a;
+  --tb-fd-radius: 0.65rem;
+  --tb-fd-ico: 2.6rem;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 1rem;
+}
+.tb-field__label {
+  color: var(--tb-fd-ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.tb-field__hint {
+  grid-row: 3;
+  color: var(--tb-fd-mut);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+.tb-field__box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--tb-fd-line);
+  border-radius: var(--tb-fd-radius);
+  background: var(--tb-fd-bg);
+}
+.tb-field__icon {
+  position: absolute;
+  inset-inline-start: 0.7rem;
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  color: var(--tb-fd-mut);
+  pointer-events: none;
+}
+.tb-field__input {
+  inline-size: 100%;
+  min-block-size: 2.9rem;
+  padding-block: 0.6rem;
+  padding-inline-start: var(--tb-fd-ico);
+  padding-inline-end: 0.9rem;
+  border: 0;
+  border-radius: inherit;
+  background: none;
+  color: var(--tb-fd-ink);
+  font: inherit;
+  line-height: 1.6;
+}
+.tb-field__input::placeholder { color: var(--tb-fd-mut); opacity: 1; }
+.tb-field__input:focus { outline: none; }
+.tb-field__box:focus-within {
+  border-color: var(--tb-fd-focus);
+  box-shadow: 0 0 0 3px rgb(27 77 216 / 0.18);
+}
+.tb-field--invalid .tb-field__box { border-color: #b42318; }
+.tb-field--invalid .tb-field__hint { color: #b42318; }
+.tb-field--invalid .tb-field__box:focus-within { box-shadow: 0 0 0 3px rgb(180 35 24 / 0.18); }
+.tb-field__input:disabled { background: #f4f6f9; color: var(--tb-fd-mut); cursor: not-allowed; }
+.tb-field__count {
+  position: absolute;
+  inset-inline-end: 0.7rem;
+  color: var(--tb-fd-mut);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tb-field__box { transition: none; }
+}

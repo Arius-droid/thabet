@@ -1,0 +1,76 @@
+/* xv-stat — أرقام داخل نص عربي بلا انقلاب (L0: CSS خالص)
+   العلة الشائعة: "١٬٢٠4 زائر" تنقلب أو تتفكك لأن الأرقام LTR وسط RTL.
+   الحل: عزل ثنائي الاتجاه + أرقام جدولية + تنسيق أرقام عربي/لاتيني بخاصية واحدة. */
+.tb-stat {
+  --tb-st-num: #10151d;
+  --tb-st-mut: #64708a;
+  --tb-st-line: #e6e9ef;
+  display: grid;
+  gap: 0.2rem;
+  padding-inline-end: 1.1rem;
+  border-inline-end: 1px solid var(--tb-st-line);
+  font-size: 1rem;
+}
+.tb-stat:last-of-type { border-inline-end: 0; padding-inline-end: 0; }
+.tb-stat__num {
+  color: var(--tb-st-num);
+  font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums lining-nums;
+  unicode-bidi: isolate;
+  letter-spacing: -0.01em;
+}
+.tb-stat__label {
+  color: var(--tb-st-mut);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.tb-stat__delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #14663c;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  unicode-bidi: isolate-override;
+  white-space: nowrap;
+}
+.tb-stat__delta--down { color: #a5271c; }
+.tb-stat__unit {
+  color: var(--tb-st-mut);
+  font-size: 0.8em;
+  font-weight: 600;
+}
+.tb-stat__bar {
+  overflow: hidden;
+  inline-size: 100%;
+  block-size: 4px;
+  margin-block-start: 0.35rem;
+  border-radius: 999px;
+  background: var(--tb-st-line);
+}
+.tb-stat__bar > span {
+  display: block;
+  block-size: 100%;
+  inline-size: var(--tb-st-fill, 0%);
+  border-radius: inherit;
+  background: #1b4dd8;
+  transition: inline-size 0.4s ease;
+}
+@media (max-width: 30em) {
+  .tb-stat {
+    grid-template-columns: auto auto;
+    align-items: baseline;
+    gap: 0.5rem;
+    padding-block-end: 0.7rem;
+    padding-inline-end: 0;
+    border-inline-end: 0;
+    border-block-end: 1px solid var(--tb-st-line);
+  }
+  .tb-stat__bar { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tb-stat__bar > span { transition: none; }
+}
