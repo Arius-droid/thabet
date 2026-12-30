@@ -16,12 +16,47 @@
   "description_en": "Accessible tabs with roving tabindex and arrow/Home/End navigation that mirrors automatically with the container's writing direction. One CSS file plus one JS module.",
   "approved_version": "",
   "next_review": "",
-  "reproducible": ["node scripts/verify.mjs", "node scripts/validate.mjs"],
+  "reproducible": [
+    "node scripts/verify.mjs",
+    "node scripts/validate.mjs"
+  ],
   "dependencies": [],
   "variables": [],
   "model": null,
-  "claims": { "zero_dependency": true, "rtl_safe": true, "responsive": true, "browser_matrix": false, "security_audit": false },
+  "claims": {
+    "zero_dependency": true,
+    "rtl_safe": true,
+    "responsive": true,
+    "browser_matrix": false,
+    "security_audit": false
+  },
   "scope": "SCOPE.md",
   "evidence": "EVIDENCE.md",
-  "files": []
+  "files": [
+    {
+      "path": "demo.html",
+      "sha256": "739b9af89aeccadc79f9b29b8a9692d61f5b0a4787ffd755b04539472ba6d701"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "sha256": "8ea3b894a7cdfab0127cd12e99c93cd0384fc39b7d2cd02a59eabf5dcf32d896"
+    },
+    {
+      "path": "README.md",
+      "sha256": "28d2fdc827d1dee3de445f255c8cf1925a99aa907942913014b0c7fd1c973b65"
+    },
+    {
+      "path": "SCOPE.md",
+      "sha256": "c8e0b4309c99ce60e697c9bc3317f92bb7324a5dcca816306f677d5b3ef94c47"
+    },
+    {
+      "path": "style.css",
+      "sha256": "9e6fcbc81fd9f227bfe50d8f1fdb09d122068a22ddb8d3740716b213f7bf47f5"
+    },
+    {
+      "path": "tb-tabs.js",
+      "sha256": "e59ef2e6ead710ea2f77fe99f6cdb4023121f7fb4b34ceadd3aa391a864246f2"
+    }
+  ],
+  "sealed_at": "2026-12-30"
 }

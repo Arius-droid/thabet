@@ -6,15 +6,15 @@
   "asset_type": "component",
   "domain": "cosmetic",
   "autonomy_level": "L0",
-  "status": "review",
+  "status": "approved",
   "visibility": "public",
   "risk": "low",
   "author": "ai:qwen",
-  "reviewer": null,
-  "reviewed_by_human": false,
+  "reviewer": "human:Mohammad.cod",
+  "reviewed_by_human": true,
   "description_ar": "زر استجابة بصرية عند الضغط، بملف CSS واحد، مع دعم كامل لاتجاهي الكتابة وحلقة تركيز ظاهرة.",
-  "approved_version": "",
-  "next_review": "",
+  "approved_version": "1.1.0",
+  "next_review": "2027-06-28",
   "reproducible": [
     "node scripts/verify.mjs",
     "node scripts/validate.mjs"
@@ -38,7 +38,7 @@
     },
     {
       "path": "EVIDENCE.md",
-      "sha256": "feebd7a2c4590144812bb8b1b735b1b9f3e174739fc0068a78dd9fc973ae0c59"
+      "sha256": "0a78132ec68748f0db7df7ed9bf416978d8ae74816c4a90d10585f9c315ded66"
     },
     {
       "path": "README.md",
